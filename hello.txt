@@ -1,1 +1,2 @@
 Hello GitHub! My first Git practice.
+I am learning Git and GitHub.
